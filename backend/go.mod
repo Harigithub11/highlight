@@ -1,6 +1,6 @@
 module github.com/highlight-run/highlight/backend
 
-go 1.23.8
+go 1.25.0
 
 replace golang.org/x/crypto => golang.org/x/crypto v0.17.0
 
@@ -92,7 +92,7 @@ require (
 	go.opentelemetry.io/otel/sdk v1.33.0
 	go.opentelemetry.io/otel/trace v1.33.0
 	golang.org/x/mod v0.27.0
-	golang.org/x/oauth2 v0.24.0
+	golang.org/x/oauth2 v0.36.0
 	golang.org/x/sync v0.16.0
 	golang.org/x/text v0.27.0
 	google.golang.org/api v0.185.0
