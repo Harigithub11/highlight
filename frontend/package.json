@@ -122,7 +122,7 @@
 		]
 	},
 	"devDependencies": {
-		"@babel/core": "^7.19.0",
+		"@babel/core": "^7.29.0",
 		"@graphql-codegen/cli": "^5.0.2",
 		"@graphql-codegen/import-types-preset": "^1.18.1",
 		"@graphql-codegen/named-operations-object": "^3.0.0",
