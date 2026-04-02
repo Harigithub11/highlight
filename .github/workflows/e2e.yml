@@ -41,7 +41,7 @@ jobs:
                   cache: 'poetry'
 
             - name: Install Doppler CLI
-              uses: dopplerhq/cli-action@v3
+              uses: dopplerhq/cli-action@v4
 
             - name: Install dependencies
               working-directory: ./e2e/tests
@@ -197,7 +197,7 @@ jobs:
                   cache: 'poetry'
 
             - name: Install Doppler CLI
-              uses: dopplerhq/cli-action@v3
+              uses: dopplerhq/cli-action@v4
 
             - name: Install dependencies
               working-directory: ./e2e/tests

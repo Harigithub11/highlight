@@ -51,7 +51,7 @@ jobs:
                   aws-region: us-east-2
 
             - name: Install Doppler CLI
-              uses: dopplerhq/cli-action@v3
+              uses: dopplerhq/cli-action@v4
 
             - name: Install Playwright Browsers
               run: npx playwright install --with-deps
