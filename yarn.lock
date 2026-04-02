@@ -13287,10 +13287,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@next/env@npm:15.5.12, @next/env@npm:^15.1.9":
+"@next/env@npm:15.5.12":
   version: 15.5.12
   resolution: "@next/env@npm:15.5.12"
   checksum: 10/1ec277290f8c54a547f1459cffe42b1dfc132c4583b21467cb9dba14583fe9d84a52a8213e8a698ffaaf50e75737520fc645a3d8b7a01ef604df7232a33f4727
+  languageName: node
+  linkType: hard
+
+"@next/env@npm:^16.2.2":
+  version: 16.2.2
+  resolution: "@next/env@npm:16.2.2"
+  checksum: 10/4525e4ed943d9d437f9519efd95569fef53c6f3ddf381a0f06abfb6ae813a1514f3e6854da829b526d490c3306b44f8da526ba99986eca8bb1ea9cf0c0fdf6c3
   languageName: node
   linkType: hard
 
@@ -49445,7 +49452,7 @@ __metadata:
     "@highlight-run/next": "workspace:*"
     "@highlight-run/pino": "workspace:*"
     "@launchdarkly/js-client-sdk": "npm:^0.4.1"
-    "@next/env": "npm:^15.1.9"
+    "@next/env": "npm:^16.2.2"
     "@prisma/client": "npm:^6.4.1"
     "@prisma/instrumentation": "npm:^6.4.1"
     "@tanstack/react-query": "npm:^4.36.1"
